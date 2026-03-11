@@ -1,0 +1,51 @@
+text = input("Enter a string: ")
+
+length = len(text)
+
+print("The length of the string is:", length)
+
+text = input("Enter a string: ")
+
+count = 0
+for char in text:
+    count = count + 1
+
+print("Number of characters:", count)
+
+text = input("Enter a string: ")
+
+first = text[0]
+new_string = first + text[1:].replace(first, "$")
+
+print("Result:", new_string)
+
+str1 = input("Enter first string: ")
+str2 = input("Enter second string: ")
+
+new_str1 = str2[:2] + str1[2:]
+new_str2 = str1[:2] + str2[2:]
+
+print("Result:", new_str1 + " " + new_str2)
+
+word1 = "I"
+word2 = "love"
+word3 = "learning"
+word4 = "Python"
+
+sentence = word1 + " " + word2 + " " + word3 + " " + word4
+
+print(sentence)
+
+str1 = input("Enter first string: ")
+str2 = input("Enter second string: ")
+
+result = str1 + " " + str2
+
+print("Concatenated string:", result)
+
+name = "rhianne"
+age = "19"
+
+paragraph = "My name is " + name + " and I am " + age + " years old. I am currently studying programming and learning Python."
+
+print(paragraph)
